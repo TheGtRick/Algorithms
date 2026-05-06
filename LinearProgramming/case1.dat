@@ -1,0 +1,17 @@
+data;
+
+set E := e1 e2 e3;
+set W := w1 w2;
+
+param: x y z l :=
+e1 2 3 0 10
+e2 5 4 0 15
+e3 6 7 0 20
+;
+
+param: xw yw zw s c r :=
+w1 3 3 0 5 20 3
+w2 6 6 0 5 20 3
+;
+
+end;

@@ -1,0 +1,22 @@
+data;
+
+set E := e1 e2 e3 e4 e5;
+set W := w1 w2 w3;
+
+param: x y z l :=
+e1  2  2  0   10
+e2  3  4  1   12
+e3  5  5  1   15
+e4  6  4  2   14
+e5  8  6  2   18
+;
+
+param: xw yw zw s c r :=
+w1  3  3  1   6   6   4
+w2  5  5  1   5   6   4
+w3  8  7  2   4   7   3
+;
+
+param penalty := 1000;
+
+end;
